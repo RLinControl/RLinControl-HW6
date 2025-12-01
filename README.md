@@ -17,7 +17,7 @@ The Jupyter notebook in this repository provides a framework to:
 
 1. Implement the **DQN Network and Agent**
 2. Implement the **REINFORCE Policy Network and Agent**
-3. Implement **REINFORCE with a Baseline (Actor and Critic)**
+3. Implement **REINFORCE with a Baseline**
 4. Train all algorithms on the **CartPole environment**
 5. Plot and compare episode rewards for each approach
 6. Evaluate the learned control behavior
